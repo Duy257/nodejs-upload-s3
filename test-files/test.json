@@ -1,0 +1,12 @@
+{
+  "name": "Test File",
+  "version": "1.0.0",
+  "description": "Sample JSON file for testing",
+  "data": {
+    "files": ["sample.txt", "test.json"],
+    "upload": {
+      "success": true,
+      "timestamp": "2025-01-17T16:50:00Z"
+    }
+  }
+}
